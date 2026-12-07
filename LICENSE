@@ -1,0 +1,15 @@
+Breamup
+Copyright (c) 2026 BAQIX LIMITED. All rights reserved.
+
+Breamup is free to use. You may download it, run it and copy it for your own use and
+for your work, at no cost, with no account and no time limit.
+
+Breamup is closed source. You may not sell it, rent it, change it, or take it apart to
+get its source code, except where the law allows that anyway.
+
+Breamup comes as is, with no warranty of any kind. BAQIX LIMITED is not liable for any damage or
+loss that comes from using it.
+
+The programs Breamup downloads for you (nginx, PHP, MariaDB, cloudflared, restic) and
+the libraries inside Breamup are not covered by this license; each keeps its own
+license. See gui\THIRD-PARTY-NOTICES.txt and gui\THIRD-PARTY-NOTICES-ENGINE.txt.
