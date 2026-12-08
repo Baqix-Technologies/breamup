@@ -49,7 +49,7 @@ No account, no trial, no paid tier.
 
 ## Download and start
 
-1. Download `Breamup-<version>-windows-x64.exe` from the
+1. Download `Breamup.exe` from the
    [latest release](https://github.com/Baqix-Technologies/breamup/releases/latest).
 2. Put it in an empty folder of its own and run it. The first start unpacks the app next
    to it; later starts are instant.
@@ -67,7 +67,7 @@ To check that your download is the real file, compare its hash with `SHA256SUMS`
 same release:
 
 ```
-certutil -hashfile Breamup-<version>-windows-x64.exe SHA256
+certutil -hashfile Breamup.exe SHA256
 ```
 
 ## Updates
